@@ -1,5 +1,7 @@
 # dependencies
 node_modules/
+# pnpm 11 会把 store 建在项目根目录
+.pnpm-store/
 
 # next.js build output
 .next/

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { GoogleAnalytics } from '@/components/google-analytics';
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 import '../globals.css';
@@ -14,6 +15,7 @@ export default function EnRootLayout({children}:{children:React.ReactNode}) {
         <link rel="alternate" hrefLang="zh-CN" href={`${BASE}/`} />
         <link rel="alternate" hrefLang="en" href={`${BASE}/en/`} />
         <link rel="alternate" hrefLang="x-default" href={`${BASE}/`} />
+        <GoogleAnalytics />
       </head>
       <body>{children}</body>
     </html>
